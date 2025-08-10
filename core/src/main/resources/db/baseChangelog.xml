@@ -16,6 +16,4 @@
     <include file="changelog/2025_06_09_products_27-29_companies.xml" relativeToChangelogFile="true"/>
     <include file="changelog/2025_06_09_products_30-31_companies.xml" relativeToChangelogFile="true"/>
 
-
-
 </databaseChangeLog>

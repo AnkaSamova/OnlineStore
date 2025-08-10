@@ -6,8 +6,8 @@
     <modelVersion>4.0.0</modelVersion>
 
     <parent>
-        <groupId>ru.itgirl</groupId>
-        <artifactId>store-platform-application-chill-team</artifactId>
+        <groupId>ru.team</groupId>
+        <artifactId>OnlineStore</artifactId>
         <version>0.0.1-SNAPSHOT</version>
         <relativePath>../pom.xml</relativePath>
     </parent>
@@ -33,9 +33,9 @@
             <scope>test</scope>
         </dependency>
         <dependency>
-            <groupId>ru.itgirl</groupId>
+            <groupId>ru.team</groupId>
             <artifactId>core</artifactId>
-            <version>${project.version}</version>
+            <version>0.0.1-SNAPSHOT</version>
         </dependency>
         <dependency>
             <groupId>org.springframework.cloud</groupId>
